@@ -1,0 +1,58 @@
+{
+  "builtAt": "deterministic",
+  "pack": {
+    "name": "CozyTech 温馨生电 1.21.11",
+    "version": "1.0.0",
+    "minecraft": "1.21.11",
+    "fabricLoader": "0.20.1"
+  },
+  "mrpack": {
+    "file": "CozyTech-1.21.11-1.0.0.mrpack",
+    "bytes": 32864022,
+    "sha256": "61d956741c9ceccd23e15d21795538dd811ed74b5d0565c95959dbec00eee5f7",
+    "files_cdn": 94,
+    "mods_total": 79,
+    "overrides_entries": 444,
+    "stats": {
+      "mods_cdn": 77,
+      "mods_override": 2,
+      "mods_skipped": 2,
+      "res_cdn": 17,
+      "res_override": 2,
+      "res_skipped": 2
+    },
+    "overrides": {
+      "config": 94,
+      "schematics": 340,
+      "overrides_res": 4
+    }
+  },
+  "server_zip": {
+    "file": "CozyTech-1.21.11-1.0.0-server.zip",
+    "bytes": 102746630,
+    "sha256": "db7bdcadb648a24e149d7557f6f89882a6869d229f0c94888dd6493215e03871",
+    "mods": 28
+  },
+  "override_resources": [
+    {
+      "folder": "mods",
+      "filename": "ftb-library-fabric-2111.1.1.jar",
+      "reason": "non-modrinth"
+    },
+    {
+      "folder": "mods",
+      "filename": "ftb-ultimine-fabric-2111.1.1.jar",
+      "reason": "non-modrinth"
+    },
+    {
+      "folder": "resourcepacks",
+      "filename": "Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
+      "reason": "local-hash-mismatch"
+    },
+    {
+      "folder": "resourcepacks",
+      "filename": "Sodium(钠)模组汉化包8.zip",
+      "reason": "local-hash-mismatch"
+    }
+  ]
+}

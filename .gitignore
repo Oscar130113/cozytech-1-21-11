@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.class
+*.jar
+*.zip
+*.mrpack
+staging/
+backups/
+.dist/
+.DS_Store

@@ -1,0 +1,1589 @@
+{
+  "complementary-reimagined": {
+    "slug": "complementary-reimagined",
+    "folder": "shaderpacks",
+    "version_id": "fokAwHpM",
+    "version_number": "r5.10.1",
+    "project_id": "HVnmMxH1",
+    "file": {
+      "id": "oejeqDvb",
+      "hashes": {
+        "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+        "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
+      },
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "filename": "ComplementaryReimagined_r5.10.1.zip",
+      "primary": true,
+      "size": 567666,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+    "pack_mcmeta": null,
+    "touches_rs": [],
+    "game_versions": [
+      "26.3",
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9",
+      "1.21.8",
+      "1.21.7",
+      "1.21.6",
+      "1.21.5",
+      "1.21.4",
+      "1.21.3",
+      "1.21.2",
+      "1.21.1",
+      "1.21",
+      "1.20.6",
+      "1.20.5",
+      "1.20.4",
+      "1.20.3",
+      "1.20.2",
+      "1.20.1",
+      "1.20",
+      "1.19.4",
+      "1.19.3",
+      "1.19.2",
+      "1.19.1",
+      "1.19",
+      "1.18.2",
+      "1.18.1",
+      "1.18",
+      "1.17.1",
+      "1.17",
+      "1.16.5",
+      "1.16.4",
+      "1.16.3",
+      "1.16.2",
+      "1.16.1",
+      "1.16",
+      "1.15.2",
+      "1.15.1",
+      "1.15",
+      "1.14.4",
+      "1.14.3",
+      "1.14.2",
+      "1.14.1",
+      "1.14",
+      "1.13.2",
+      "1.13.1",
+      "1.13",
+      "1.12.2",
+      "1.12.1",
+      "1.12",
+      "1.11.2",
+      "1.11.1",
+      "1.11",
+      "1.10.2",
+      "1.10.1",
+      "1.10",
+      "1.9.4",
+      "1.9.3",
+      "1.9.2",
+      "1.9.1",
+      "1.9",
+      "1.8.9",
+      "1.8.8",
+      "1.8.7",
+      "1.8.6",
+      "1.8.5",
+      "1.8.4",
+      "1.8.3",
+      "1.8.2",
+      "1.8.1",
+      "1.8",
+      "1.7.10",
+      "26.4",
+      "26.4.1"
+    ],
+    "loaders": [
+      "iris",
+      "optifine"
+    ]
+  },
+  "makeup-ultra-fast-shaders": {
+    "slug": "makeup-ultra-fast-shaders",
+    "folder": "shaderpacks",
+    "version_id": "lmC9ppNR",
+    "version_number": "9.6b",
+    "project_id": "izsIPI7a",
+    "file": {
+      "id": "LOpQwmWq",
+      "hashes": {
+        "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4",
+        "sha1": "a9c8a6e6282baa102002a59a848430346ea81996"
+      },
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+      "filename": "MakeUp-UltraFast-9.6b.zip",
+      "primary": true,
+      "size": 406863,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/shaderpacks/MakeUp-UltraFast-9.6b.zip",
+    "pack_mcmeta": null,
+    "touches_rs": [],
+    "game_versions": [
+      "26.3",
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9",
+      "1.21.8",
+      "1.21.7",
+      "1.21.6",
+      "1.21.5",
+      "1.21.4",
+      "1.21.3",
+      "1.21.2",
+      "1.21.1",
+      "1.21",
+      "1.20.6",
+      "1.20.5",
+      "1.20.4",
+      "1.20.3",
+      "1.20.2",
+      "1.20.1",
+      "1.20",
+      "1.19.4",
+      "1.19.3",
+      "1.19.2",
+      "1.19.1",
+      "1.19",
+      "1.18.2",
+      "1.18.1",
+      "1.18",
+      "1.17.1",
+      "1.17",
+      "1.16.5",
+      "1.16.4",
+      "1.16.3",
+      "1.16.1",
+      "1.16.2",
+      "1.16",
+      "1.15.2",
+      "1.15.1",
+      "1.15",
+      "1.14.4",
+      "1.14.3",
+      "1.14.2",
+      "1.14.1",
+      "1.14",
+      "1.13.2",
+      "1.13.1",
+      "1.13",
+      "1.12.2",
+      "26.4.1",
+      "26.4"
+    ],
+    "loaders": [
+      "iris",
+      "optifine"
+    ]
+  },
+  "rethinking-voxels": {
+    "slug": "rethinking-voxels",
+    "folder": "shaderpacks",
+    "version_id": "cpD4esk9",
+    "version_number": "r0.1-beta9",
+    "project_id": "kmwfVOoi",
+    "file": {
+      "id": "4aPzovZB",
+      "hashes": {
+        "sha1": "9689915ec1a7215eb6060be2a08eaf3a09ebdbab",
+        "sha512": "1e32f41e67e527c3c60149677a05b61c6d305e440812e29abba745b8ed304954780ca48d58b834c49835790bc3c4d38f37c893c5cbdfea9edc07b72e1dabd296"
+      },
+      "url": "https://cdn.modrinth.com/data/kmwfVOoi/versions/cpD4esk9/rethinking-voxels_r0.1-beta9.zip",
+      "filename": "rethinking-voxels_r0.1-beta9.zip",
+      "primary": true,
+      "size": 8301317,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/shaderpacks/rethinking-voxels_r0.1-beta9.zip",
+    "pack_mcmeta": null,
+    "touches_rs": [],
+    "game_versions": [
+      "1.20.1",
+      "1.20.4",
+      "1.21.1",
+      "1.21.10",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "iris"
+    ]
+  },
+  "nostalgia-ultra": {
+    "slug": "nostalgia-ultra",
+    "folder": "shaderpacks",
+    "version_id": "EOxSocIm",
+    "version_number": "16.2",
+    "project_id": "DbCgw2md",
+    "file": {
+      "id": "GBWGaymP",
+      "hashes": {
+        "sha1": "2b6532583eee16bbfb05e83ca85e057372c6baf6",
+        "sha512": "c79eaab3e799ee0f567168a96b5e34feb82282f85f14237afda635e52448d261211acf36fab7d071f535eebaf380db7e079616e023e98bdcc5aa8ac362a333de"
+      },
+      "url": "https://cdn.modrinth.com/data/DbCgw2md/versions/EOxSocIm/Nostalgia_Ultra-V16.2.zip",
+      "filename": "Nostalgia_Ultra-V16.2.zip",
+      "primary": true,
+      "size": 136580,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/shaderpacks/Nostalgia_Ultra-V16.2.zip",
+    "pack_mcmeta": null,
+    "touches_rs": [],
+    "game_versions": [
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "iris",
+      "optifine"
+    ]
+  },
+  "xk-redstone-display": {
+    "slug": "xk-redstone-display",
+    "folder": "resourcepacks",
+    "version_id": "9t2r9663",
+    "version_number": "v26.4",
+    "project_id": "4ueVo9s5",
+    "file": {
+      "id": "BF0Dlddc",
+      "hashes": {
+        "sha1": "f73042de31d7942da5fef30433051d8cef126e43",
+        "sha512": "64e86742674ef45cfa220b0c7af7e064985a714c5eb7f25a6c65410d90284eee0f77b4dc5bddc7af193e5c1fc1b324a7e600fb5a33582662264c6068922ae4ec"
+      },
+      "url": "https://cdn.modrinth.com/data/4ueVo9s5/versions/9t2r9663/XK%20redstone%20display%2026.4.zip",
+      "filename": "XK redstone display 26.4.zip",
+      "primary": true,
+      "size": 1503332,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/resourcepacks/XK redstone display 26.4.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "pack_format": 42,
+        "supported_formats": [
+          16,
+          999
+        ],
+        "min_format": [
+          16
+        ],
+        "max_format": [
+          999
+        ],
+        "description": "§6for 1.20.2+ \n§eby XeKr in X/Utb/PMC/Bilibili"
+      },
+      "overlays": {
+        "entries": [
+          {
+            "formats": [
+              16,
+              48
+            ],
+            "min_format": [
+              16
+            ],
+            "max_format": [
+              48
+            ],
+            "directory": "format_48"
+          },
+          {
+            "formats": [
+              16,
+              80
+            ],
+            "min_format": [
+              16
+            ],
+            "max_format": [
+              80
+            ],
+            "directory": "format_80"
+          },
+          {
+            "formats": [
+              16,
+              99
+            ],
+            "min_format": [
+              16
+            ],
+            "max_format": [
+              99
+            ],
+            "directory": "format_99"
+          }
+        ]
+      }
+    },
+    "touches_rs": [
+      "assets/minecraft/blockstates/redstone_wire.json",
+      "assets/minecraft/blockstates/scaffolding.json",
+      "assets/minecraft/models/block/redstone_dust_p00.json",
+      "assets/minecraft/models/block/redstone_dust_p01.json",
+      "assets/minecraft/models/block/redstone_dust_p02.json",
+      "assets/minecraft/models/block/redstone_dust_p03.json",
+      "assets/minecraft/models/block/redstone_dust_p04.json",
+      "assets/minecraft/models/block/redstone_dust_p05.json"
+    ],
+    "game_versions": [
+      "26.4",
+      "26.3",
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9",
+      "1.21.8",
+      "1.21.7",
+      "1.21.6",
+      "1.21.5",
+      "1.21.4",
+      "1.21.3",
+      "1.21.2",
+      "1.21.1",
+      "1.21",
+      "1.20.6",
+      "1.20.5",
+      "1.20.4",
+      "1.20.3",
+      "1.20.2"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "fresh-animations": {
+    "slug": "fresh-animations",
+    "folder": "resourcepacks",
+    "version_id": "Mhvuk1Hn",
+    "version_number": "1.11.3",
+    "project_id": "50dA9Sha",
+    "file": {
+      "id": "Lw2CuUcW",
+      "hashes": {
+        "sha512": "caf0f158dca509c5182156e2dfa8e959e302548062942982e1a4ba8b0f4813c3553c91ffcc8eda4dd2169db67ddc053a04237aeb1c4265de3fe0a3ca0d5fa23a",
+        "sha1": "93b351858ff374e187f9e87dce88fbd2ea69e865"
+      },
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip",
+      "filename": "FreshAnimations_v1.11.3_1.20+.zip",
+      "primary": true,
+      "size": 743111,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "description": "§a■ 1.11.3 BASE§8\n■ By FreshLX",
+        "pack_format": 15,
+        "supported_formats": {
+          "min_inclusive": 15,
+          "max_inclusive": 75
+        },
+        "min_format": 15,
+        "max_format": 75
+      },
+      "overlays": {
+        "entries": [
+          {
+            "directory": "20-3",
+            "formats": {
+              "min_inclusive": 22,
+              "max_inclusive": 75
+            },
+            "min_format": 22,
+            "max_format": 75
+          },
+          {
+            "directory": "21-2",
+            "formats": {
+              "min_inclusive": 42,
+              "max_inclusive": 75
+            },
+            "min_format": 42,
+            "max_format": 75
+          },
+          {
+            "directory": "21-5",
+            "formats": {
+              "min_inclusive": 55,
+              "max_inclusive": 75
+            },
+            "min_format": 55,
+            "max_format": 75
+          },
+          {
+            "directory": "21-11",
+            "formats": {
+              "min_inclusive": 75,
+              "max_inclusive": 75
+            },
+            "min_format": 75,
+            "max_format": 75
+          }
+        ]
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.20",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9",
+      "1.21.8",
+      "1.21.7",
+      "1.21.6",
+      "1.21.5",
+      "1.21.4",
+      "1.21.3",
+      "1.21.2",
+      "1.21.1",
+      "1.21",
+      "1.20.6",
+      "1.20.5",
+      "1.20.4",
+      "1.20.3",
+      "1.20.2",
+      "1.20.1"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "better-leaves": {
+    "slug": "better-leaves",
+    "folder": "resourcepacks",
+    "version_id": "w4ReEpuG",
+    "version_number": "9.6",
+    "project_id": "uvpymuxq",
+    "file": {
+      "id": "iO9EsgBs",
+      "hashes": {
+        "sha512": "793dacaca4c200656e8875195e42975ecb628af114e13aad2059368b51cf45f00280f86075368e9adf492e847718a9d593bdf481664e10cf1aa9628d2a51a8d6",
+        "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073"
+      },
+      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "filename": "Better-Leaves-9.6.zip",
+      "primary": true,
+      "size": 1977146,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/resourcepacks/Better-Leaves-9.6.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "pack_format": 15,
+        "supported_formats": [
+          15,
+          255
+        ],
+        "min_format": 15,
+        "max_format": 255,
+        "description": "§2Version 9.6 §aVanilla Edition\n§e©Motschen 2026 | MIT Licence"
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3",
+      "26.4",
+      "26.4.1"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "xearo-zh-cn": {
+    "slug": "xearo-zh-cn",
+    "folder": "resourcepacks",
+    "version_id": "3qo4uycK",
+    "version_number": "26.6.3+1.47.4",
+    "project_id": "f1l4fX9A",
+    "file": {
+      "id": "ElFEibBn",
+      "hashes": {
+        "sha512": "f56d26ca4202a957278a4b9bc4f1fbcd8d1039bddc0cd6f7266b58834cc7c9f724eb199c065e49643ed317ded5a8c79010826011583fd8bcd73e5e6b45a07f73",
+        "sha1": "4931e73d6b7cafc1443e62c0294dad0fd6c91b25"
+      },
+      "url": "https://cdn.modrinth.com/data/f1l4fX9A/versions/3qo4uycK/Xaero-Maps-zh_CN-26.6.3%2B1.47.4.zip",
+      "filename": "Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
+      "primary": true,
+      "size": 67527,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/resourcepacks/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "pack_format": 15,
+        "supported_formats": [
+          3,
+          104
+        ],
+        "min_format": 3,
+        "max_format": [
+          104,
+          0
+        ],
+        "description": "全家桶无死角汉化,适配26.6.3+1.47.4\n欢迎modrinth反馈 §4By HuaHua_QuQ"
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "26.4",
+      "26.3",
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.8",
+      "1.21.1",
+      "1.21",
+      "1.20.4",
+      "1.20.1",
+      "1.20",
+      "1.19.2",
+      "1.19.1",
+      "1.18.2",
+      "1.16.5",
+      "1.16.4",
+      "1.16.3",
+      "1.16.2",
+      "1.12.2"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "sodium-chinese-localization-pack": {
+    "slug": "sodium-chinese-localization-pack",
+    "folder": "resourcepacks",
+    "version_id": "A6OVXPOV",
+    "version_number": "8.0",
+    "project_id": "c6ZgwIPR",
+    "file": {
+      "id": "ykivLpee",
+      "hashes": {
+        "sha512": "feb6aa03e47075127e12c03df8108d66e3c3468ff8a6f461f2d4026cea89f05161baeea436645cbafd95d8334b8b0ce4126f2531d874f0c3dc5176d2f1013b3b",
+        "sha1": "0fb9d015517ae69e2a7cfffd4dd9d733228742c1"
+      },
+      "url": "https://cdn.modrinth.com/data/c6ZgwIPR/versions/A6OVXPOV/Sodium%28%E9%92%A0%29%E6%A8%A1%E7%BB%84%E6%B1%89%E5%8C%96%E5%8C%858.zip",
+      "filename": "Sodium(钠)模组汉化包8.zip",
+      "primary": true,
+      "size": 62336,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/resourcepacks/Sodium(钠)模组汉化包8.zip",
+    "pack_mcmeta": {
+      "_err": "Extra data: line 9 column 1 (char 197)"
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.16.3",
+      "1.16.4",
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "cozyui-plus": {
+    "slug": "cozyui-plus",
+    "folder": "resourcepacks",
+    "version_id": "vXaZkfWj",
+    "version_number": "1.11",
+    "project_id": "G5rf50k2",
+    "file": {
+      "id": "jcKkxvRx",
+      "hashes": {
+        "sha512": "fc9edbbb71576ab76f5222abda563095fa95179db9150b77858e17e280822056da056f8112e8f36d06505933b00624d0bb9a7593729f961e177f92ceb8a310a7",
+        "sha1": "3f890594b4dba9c6493f3739a4969dd2cfc51d70"
+      },
+      "url": "https://cdn.modrinth.com/data/G5rf50k2/versions/vXaZkfWj/CozyUI%2B_v1.11_no-fonts.zip",
+      "filename": "CozyUI+_v1.11_no-fonts.zip",
+      "primary": true,
+      "size": 16183959,
+      "file_type": null
+    },
+    "path": "<仓库根目录>/staging/resourcepacks/CozyUI+_v1.11_no-fonts.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "pack_format": 15,
+        "supported_formats": [
+          1,
+          64
+        ],
+        "min_format": 1,
+        "max_format": 9999,
+        "description": [
+          {
+            "bold": false,
+            "italic": false,
+            "underlined": false,
+            "strikethrough": false,
+            "text": "By 零雾〇五Fogg05 ",
+            "color": "#ffffff"
+          },
+          {
+            "bold": false,
+            "italic": false,
+            "underlined": false,
+            "strikethrough": false,
+            "text": "🥪🥳🏖\n",
+            "color": "#ffffff"
+          },
+          {
+            "bold": false,
+            "italic": false,
+            "underlined": false,
+            "strikethrough": false,
+            "text": "1.20.0 ~ 26.4",
+            "color": "#54fcfc"
+          }
+        ]
+      }
+    },
+    "touches_rs": [
+      "assets/minecraft/textures/gui/sprites/container/slot/redstone_dust.png",
+      "assets/minecraft/textures/item/empty_slot_redstone_dust.png"
+    ],
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.2-pre1",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.5-pre1",
+      "1.20.5-pre2",
+      "1.20.5-pre3",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.2-pre1",
+      "1.21.2-pre2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "23w31a",
+      "23w32a",
+      "23w33a",
+      "23w35a",
+      "23w42a",
+      "23w43a",
+      "23w43b",
+      "23w44a",
+      "23w45a",
+      "23w46a",
+      "24w03a",
+      "24w03b",
+      "24w04a",
+      "24w05a",
+      "24w05b",
+      "24w06a",
+      "24w07a",
+      "24w09a",
+      "24w10a",
+      "24w11a",
+      "24w12a",
+      "24w13a",
+      "24w14a",
+      "24w14potato",
+      "24w18a",
+      "24w19a",
+      "24w19b",
+      "24w20a",
+      "24w33a",
+      "24w34a",
+      "24w35a",
+      "24w36a",
+      "24w37a",
+      "24w38a",
+      "24w39a",
+      "24w40a",
+      "24w44a",
+      "24w45a",
+      "24w46a",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3",
+      "26.4-snapshot-3"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "low-on-fire": {
+    "slug": "low-on-fire",
+    "folder": "resourcepacks",
+    "version_id": "yQdcUfnr",
+    "version_number": "26.4",
+    "project_id": "RRxvWKNC",
+    "file": {
+      "id": "8sN9Z5Xk",
+      "hashes": {
+        "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
+        "sha512": "713a20a8171c8249c30d9eb72342162754c627c7a86dc0971cb555faf43c322c181fd5546e0c770fc9ae922161ee846a7af951267c1d9a8a75af466a17e19d5e"
+      },
+      "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
+      "filename": "LowOnFire v26.2§8.zip",
+      "primary": true,
+      "size": 42760,
+      "file_type": null
+    },
+    "path": "<实例目录>/resourcepacks/LowOnFire v26.2§8.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "pack_format": 15,
+        "min_format": 15,
+        "max_format": 200,
+        "supported_formats": {
+          "min_inclusive": 15,
+          "max_inclusive": 200
+        },
+        "description": [
+          {
+            "text": " H",
+            "color": "#e05400"
+          },
+          {
+            "text": "a",
+            "color": "#e35b00"
+          },
+          {
+            "text": "n",
+            "color": "#e66200"
+          },
+          {
+            "text": "d",
+            "color": "#ec6f00"
+          },
+          {
+            "text": "l",
+            "color": "#f07a00"
+          },
+          {
+            "text": "e",
+            "color": "#f79300"
+          },
+          {
+            "text": " ",
+            "color": "#ffa600"
+          },
+          {
+            "text": "t",
+            "color": "#ffb900"
+          },
+          {
+            "text": "h",
+            "color": "#ffc500"
+          },
+          {
+            "text": "e",
+            "color": "#ffd70f"
+          },
+          {
+            "text": " ",
+            "color": "#ffe038"
+          },
+          {
+            "text": "h",
+            "color": "#fff04f"
+          },
+          {
+            "text": "e",
+            "color": "#fff66a"
+          },
+          {
+            "text": "a",
+            "color": "#fff66a"
+          },
+          {
+            "text": "t!",
+            "color": "#fff66a"
+          },
+          "\n",
+          {
+            "text": " §7by"
+          },
+          {
+            "text": " Haikis",
+            "color": "#f4d345"
+          },
+          {
+            "text": " §f󸼦"
+          }
+        ]
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.2-pre1",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.5-pre1",
+      "1.20.5-pre2",
+      "1.20.5-pre3",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.2-pre1",
+      "1.21.2-pre2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "23w31a",
+      "23w32a",
+      "23w33a",
+      "23w35a",
+      "23w42a",
+      "23w43a",
+      "23w43b",
+      "23w44a",
+      "23w45a",
+      "23w46a",
+      "24w03a",
+      "24w03b",
+      "24w04a",
+      "24w05a",
+      "24w05b",
+      "24w06a",
+      "24w07a",
+      "24w09a",
+      "24w10a",
+      "24w11a",
+      "24w12a",
+      "24w13a",
+      "24w14a",
+      "24w14potato",
+      "24w18a",
+      "24w19a",
+      "24w19b",
+      "24w20a",
+      "24w33a",
+      "24w34a",
+      "24w35a",
+      "24w36a",
+      "24w37a",
+      "24w38a",
+      "24w39a",
+      "24w40a",
+      "24w44a",
+      "24w45a",
+      "24w46a",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.2-pre-1",
+      "26.2-pre-2",
+      "26.2-pre-3",
+      "26.2-pre-4",
+      "26.2-pre-5",
+      "26.2-pre-6",
+      "26.2-rc-1",
+      "26.2-rc-2",
+      "26.2-snapshot-2",
+      "26.2-snapshot-3",
+      "26.2-snapshot-4",
+      "26.2-snapshot-5",
+      "26.2-snapshot-6",
+      "26.2-snapshot-7",
+      "26.2-snapshot-8",
+      "26.3",
+      "26.3-pre-1",
+      "26.3-pre-2",
+      "26.3-pre-3",
+      "26.3-rc-1",
+      "26.3-rc-2",
+      "26.3-rc-3",
+      "26.3-snapshot-1",
+      "26.3-snapshot-10",
+      "26.3-snapshot-2",
+      "26.3-snapshot-3",
+      "26.3-snapshot-4",
+      "26.3-snapshot-5",
+      "26.3-snapshot-6",
+      "26.3-snapshot-7",
+      "26.3-snapshot-8",
+      "26.3-snapshot-9",
+      "26.4.1",
+      "26.4",
+      "26.4.1-rc-4",
+      "26.4.1-rc-3",
+      "26.4.1-rc-2",
+      "26.4.1-rc-1",
+      "26.4-pre-2",
+      "26.4-pre-3",
+      "26.4-rc-1",
+      "26.4-rc-2",
+      "26.4-pre-1",
+      "26.4-snapshot-10",
+      "26.4-snapshot-9",
+      "26.4-snapshot-6",
+      "26.4-snapshot-8",
+      "26.4-snapshot-7",
+      "26.4-snapshot-4",
+      "26.4-snapshot-3",
+      "26.4-snapshot-1",
+      "26.4-snapshot-2",
+      "26.4-snapshot-5"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "fancy-crops": {
+    "slug": "fancy-crops",
+    "folder": "resourcepacks",
+    "version_id": "ZJEBZjg6",
+    "version_number": "1.3",
+    "project_id": "UGEVQ6t9",
+    "file": {
+      "id": "xTMwaOHQ",
+      "hashes": {
+        "sha512": "ce8e34ce76f5368169722f9949edf372af5d9e1d3c262395006a5a1561ed7bae1259b9d69e4838914d637817f611283bfaf8be07c7b45b317fd2bdb22f32b7e3",
+        "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e"
+      },
+      "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip",
+      "filename": "Fancy Crops v1.3.zip",
+      "primary": true,
+      "size": 92779,
+      "file_type": null
+    },
+    "path": "<实例目录>/resourcepacks/Fancy Crops v1.3.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "name": "Fancy Crops",
+        "version": "1.3",
+        "source": "https://modrinth.com/resourcepack/fancy-crops",
+        "pack_format": 15,
+        "supported_formats": {
+          "min_inclusive": 15,
+          "max_inclusive": 1024
+        },
+        "min_format": 15,
+        "max_format": 1024,
+        "description": [
+          {
+            "text": "A take on ",
+            "color": "#808080"
+          },
+          {
+            "text": "prettier Minecraft farming",
+            "color": "#a0a0a0"
+          },
+          {
+            "text": " by ",
+            "color": "#808080"
+          },
+          {
+            "text": "Bee",
+            "color": "#beabee"
+          }
+        ]
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "simple-grass-flowers": {
+    "slug": "simple-grass-flowers",
+    "folder": "resourcepacks",
+    "version_id": "Cd4Xa7Sr",
+    "version_number": "2.0.0",
+    "project_id": "ti9KkMHm",
+    "file": {
+      "id": "u8Vzp4qY",
+      "hashes": {
+        "sha1": "afb56cfc90e663526352f7bd75a3c733178fca45",
+        "sha512": "9ad752e71feb8fea4ccf2ecb23eecb85d48285e95744f28902bf505423a849a2ff74da6273982e7d38f7ea74385c67a9c188beaff38dae6e23473fbbd8bc11b5"
+      },
+      "url": "https://cdn.modrinth.com/data/ti9KkMHm/versions/Cd4Xa7Sr/Simple%20Grass%20Flowers%20v2.0.0.zip",
+      "filename": "Simple Grass Flowers v2.0.0.zip",
+      "primary": true,
+      "size": 208597,
+      "file_type": null
+    },
+    "path": "<实例目录>/resourcepacks/Simple Grass Flowers v2.0.0.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "description": [
+          {
+            "text": "Grass > Flowery Grass",
+            "color": "#6fe031"
+          },
+          {
+            "text": "\nCreated By: @2DWisp",
+            "color": "dark_aqua"
+          }
+        ],
+        "pack_format": 15,
+        "supported_formats": [
+          15,
+          9999
+        ],
+        "min_format": 15,
+        "max_format": 9999
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.2-pre1",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.5-pre1",
+      "1.20.5-pre2",
+      "1.20.5-pre3",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.2-pre1",
+      "1.21.2-pre2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "23w31a",
+      "23w32a",
+      "23w33a",
+      "23w35a",
+      "23w42a",
+      "23w43a",
+      "23w43b",
+      "23w44a",
+      "23w45a",
+      "23w46a",
+      "24w03a",
+      "24w03b",
+      "24w04a",
+      "24w05a",
+      "24w05b",
+      "24w06a",
+      "24w07a",
+      "24w09a",
+      "24w10a",
+      "24w11a",
+      "24w12a",
+      "24w13a",
+      "24w14a",
+      "24w14potato",
+      "24w18a",
+      "24w19a",
+      "24w19b",
+      "24w20a",
+      "24w33a",
+      "24w34a",
+      "24w35a",
+      "24w36a",
+      "24w37a",
+      "24w38a",
+      "24w39a",
+      "24w40a",
+      "24w44a",
+      "24w45a",
+      "24w46a",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "fresh-animations-extensions": {
+    "slug": "fresh-animations-extensions",
+    "folder": "resourcepacks",
+    "version_id": "vrCmJytA",
+    "version_number": "1.10.3",
+    "project_id": "YAVTU8mK",
+    "file": {
+      "id": "ZEbc9x74",
+      "hashes": {
+        "sha512": "7bbec9143612ef2ab28053e90d264511198e4a6cbdde543a076e3f7425ff026bed9d0349ea7e5fd8c0d77c40f0e8ea89b80bc566a48c0f64cfaff575d53cf7ad",
+        "sha1": "c6394c5dac5e2194a3ba3b069174c3e2a46e0e0b"
+      },
+      "url": "https://cdn.modrinth.com/data/YAVTU8mK/versions/vrCmJytA/FA%2BAll_Extensions-v1.10.3.zip",
+      "filename": "FA+All_Extensions-v1.10.3.zip",
+      "primary": true,
+      "size": 554384,
+      "file_type": null
+    },
+    "path": "<实例目录>/resourcepacks/FA+All_Extensions-v1.10.3.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "description": "§4■ 1.10.3 All Extensions§8\n■ By FreshLX",
+        "pack_format": 15,
+        "supported_formats": {
+          "min_inclusive": 15,
+          "max_inclusive": 999
+        },
+        "min_format": 15,
+        "max_format": 999
+      },
+      "overlays": {
+        "entries": [
+          {
+            "directory": "20-3",
+            "formats": {
+              "min_inclusive": 22,
+              "max_inclusive": 999
+            },
+            "min_format": 22,
+            "max_format": 999
+          },
+          {
+            "directory": "21-2",
+            "formats": {
+              "min_inclusive": 42,
+              "max_inclusive": 999
+            },
+            "min_format": 42,
+            "max_format": 999
+          },
+          {
+            "directory": "21-5",
+            "formats": {
+              "min_inclusive": 55,
+              "max_inclusive": 999
+            },
+            "min_format": 55,
+            "max_format": 999
+          },
+          {
+            "directory": "21-6",
+            "formats": {
+              "min_inclusive": 63,
+              "max_inclusive": 999
+            },
+            "min_format": 63,
+            "max_format": 999
+          },
+          {
+            "directory": "26-1",
+            "formats": {
+              "min_inclusive": 84,
+              "max_inclusive": 999
+            },
+            "min_format": 84,
+            "max_format": 999
+          }
+        ]
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.20",
+      "26.4",
+      "26.3",
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9",
+      "1.21.8",
+      "1.21.7",
+      "1.21.6",
+      "1.21.5",
+      "1.21.4",
+      "1.21.3",
+      "1.21.2",
+      "1.21.1",
+      "1.21",
+      "1.20.6",
+      "1.20.5",
+      "1.20.4",
+      "1.20.3",
+      "1.20.2",
+      "1.20.1",
+      "26.4.1"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "redstone-tweaks": {
+    "slug": "redstone-tweaks",
+    "folder": "resourcepacks",
+    "version_id": "XauQUBeR",
+    "version_number": "2.5.3",
+    "project_id": "RvfAlf4Z",
+    "file": {
+      "id": "VBIpPK9k",
+      "hashes": {
+        "sha1": "83e0af003e1ccbe1f08bdce2cdbdbe1156809a95",
+        "sha512": "03810ceb5a04286ea9e8db6e0918002c11a34eb37d19e128d1c5317c3cda2ac03c50fe567a29baffaba5a4bdb0e59535bf74e7ad20489fc4bb736db596782b39"
+      },
+      "url": "https://cdn.modrinth.com/data/RvfAlf4Z/versions/XauQUBeR/Redstone%20Tweaks%202.5.3.zip",
+      "filename": "Redstone Tweaks 2.5.3.zip",
+      "primary": true,
+      "size": 1742461,
+      "file_type": null
+    },
+    "path": "<实例目录>/resourcepacks/Redstone Tweaks 2.5.3.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "min_format": 46,
+        "max_format": 75,
+        "pack_format": 75,
+        "supported_formats": [
+          46,
+          75
+        ],
+        "description": "§7v2.5.3 §8• §7by §cRexxStone\n§7with RPO settings by §bKikuGie"
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.21.10",
+      "1.21.11",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "jicklus": {
+    "slug": "jicklus",
+    "folder": "resourcepacks",
+    "version_id": "M7WLtQuy",
+    "version_number": "201",
+    "project_id": "E4PmmlqX",
+    "file": {
+      "id": "27qzQ1oV",
+      "hashes": {
+        "sha1": "3bcf400a666ef2b6a46436cdfa53b0fbf924e700",
+        "sha512": "9685f34004e3df3c8da59fa87523ae959202b2a6b7f4111c15b84869e04b35d3618e62b1f1a6d8c873d7906bb936c8c0bda2cf7679b77858f848c5ea2295807d"
+      },
+      "url": "https://cdn.modrinth.com/data/E4PmmlqX/versions/M7WLtQuy/JICKLUS.zip",
+      "filename": "JICKLUS.zip",
+      "primary": true,
+      "size": 17497466,
+      "file_type": null
+    },
+    "path": "<实例目录>/resourcepacks/JICKLUS.zip",
+    "pack_mcmeta": {
+      "pack": {
+        "description": "A pack by Jack!",
+        "pack_format": 15,
+        "supported_formats": {
+          "min_inclusive": 15,
+          "max_inclusive": 999
+        },
+        "min_format": 15,
+        "max_format": 999
+      },
+      "overlays": {
+        "entries": [
+          {
+            "directory": "20-3",
+            "formats": {
+              "min_inclusive": 22,
+              "max_inclusive": 999
+            },
+            "min_format": 22,
+            "max_format": 999
+          },
+          {
+            "directory": "21-2",
+            "formats": {
+              "min_inclusive": 42,
+              "max_inclusive": 999
+            },
+            "min_format": 42,
+            "max_format": 999
+          },
+          {
+            "directory": "21-5",
+            "formats": {
+              "min_inclusive": 55,
+              "max_inclusive": 999
+            },
+            "min_format": 55,
+            "max_format": 999
+          }
+        ]
+      }
+    },
+    "touches_rs": [],
+    "game_versions": [
+      "1.21.11",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "loaders": [
+      "minecraft"
+    ]
+  },
+  "3d-default": {
+    "slug": "3d-default",
+    "folder": "resourcepacks",
+    "version_id": "sijMaZcF",
+    "version_number": "1.16.1",
+    "project_id": "5aPp18Lx",
+    "file": {
+      "id": "8EbL0wk7",
+      "hashes": {
+        "sha512": "f5b1ca7143cc5871428764281e9b73f32399d03227c38f4bd9fc41318872900582af94ee828fedee89eb00d235ed06e721b9c23baea44c01bffd846ce246af6a",
+        "sha1": "fba32684b248c7694e48444c7b6c4e95f8a945d8"
+      },
+      "url": "https://cdn.modrinth.com/data/5aPp18Lx/versions/sijMaZcF/3D%20Default%201.21.2%2B%20v1.16.1.zip",
+      "filename": "3D Default 1.21.2+ v1.16.1.zip",
+      "primary": true,
+      "size": 975718,
+      "file_type": null
+    }
+  },
+  "dimensionalized-3d-essentials": {
+    "slug": "dimensionalized-3d-essentials",
+    "folder": "resourcepacks",
+    "version_id": "h0O0Zdcn",
+    "version_number": "1.7.1",
+    "project_id": "BiLh6qyB",
+    "file": {
+      "id": "yFOefmFN",
+      "hashes": {
+        "sha512": "240ac88e526aec86e703d9437c0595f79ab0adf555832ff40a226147d80cb88d0bc901118098b759fb84141264afc89ef98ae31a3055469632c2f2cd132fc2bc",
+        "sha1": "29d2d44f732afcf2571467d47c1403c6e9087664"
+      },
+      "url": "https://cdn.modrinth.com/data/BiLh6qyB/versions/h0O0Zdcn/%C2%A76Dimensionalized%203D%20Essentials.zip",
+      "filename": "§6Dimensionalized 3D Essentials.zip",
+      "primary": true,
+      "size": 573339,
+      "file_type": null
+    }
+  },
+  "fa-player-extension": {
+    "slug": "fa-player-extension",
+    "folder": "resourcepacks",
+    "version_id": "Wj7NeGjP",
+    "version_number": "1.1.0",
+    "project_id": "TAIMVZCL",
+    "file": {
+      "id": "m6rZxKQF",
+      "hashes": {
+        "sha512": "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e",
+        "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a"
+      },
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "filename": "FA+Player-v1.1.zip",
+      "primary": true,
+      "size": 110203,
+      "file_type": null
+    }
+  },
+  "better-3d-beds": {
+    "slug": "better-3d-beds",
+    "folder": "resourcepacks",
+    "version_id": "d3akIBaA",
+    "version_number": "3.0",
+    "project_id": "LukwUauE",
+    "file": {
+      "id": "Oenrmf2i",
+      "hashes": {
+        "sha512": "cbae31fd16d757eba34e539c60b979e6fb5062a01810a33633914d2cce98d4072a902c4119bd9c192f461b755c676c0ac2eb866725e3a58a2e72cdc1d0ad56dd",
+        "sha1": "0a1492aa035665650d70b99d09b6c45ed05f9b3e"
+      },
+      "url": "https://cdn.modrinth.com/data/LukwUauE/versions/d3akIBaA/%C2%A7lBetter%20Beds.zip",
+      "filename": "§lBetter Beds.zip",
+      "primary": true,
+      "size": 114299,
+      "file_type": null
+    }
+  },
+  "3d-remix": {
+    "slug": "3d-remix",
+    "folder": "resourcepacks",
+    "version_id": "qLSiV3i1",
+    "version_number": "1.6.3",
+    "project_id": "hEryS7JL",
+    "file": {
+      "id": "DSdxPCY1",
+      "hashes": {
+        "sha512": "286a394576a4330dbe623b2cf75f515ef12edb152ea91069bd241b59915d5abbbf4fabfeb59fd6015e5e7dd955277af74c240e8cdce81d11d98bcac2c86ce12e",
+        "sha1": "fda6653503eb564f369c1ac043c52f1d7fa99290"
+      },
+      "url": "https://cdn.modrinth.com/data/hEryS7JL/versions/qLSiV3i1/3D%20Remix.zip",
+      "filename": "3D Remix.zip",
+      "primary": true,
+      "size": 1018980,
+      "file_type": null
+    }
+  }
+}

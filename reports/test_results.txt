@@ -1,0 +1,80 @@
+test_client_backup_contents_and_exclusions (test_backup.TestBackup.test_client_backup_contents_and_exclusions) ... ok
+test_help_and_cli_success (test_backup.TestBackup.test_help_and_cli_success) ... ok
+test_keep_zero_disables_rotation (test_backup.TestBackup.test_keep_zero_disables_rotation) ... ok
+test_locked_world_is_refused_unless_forced (test_backup.TestBackup.test_locked_world_is_refused_unless_forced) ... ok
+test_missing_game_dir_and_empty_dir_fail (test_backup.TestBackup.test_missing_game_dir_and_empty_dir_fail) ... ok
+test_restore_roundtrip (test_backup.TestBackup.test_restore_roundtrip) ... ok
+test_rotation_keeps_newest (test_backup.TestBackup.test_rotation_keeps_newest) ... ok
+test_server_profile_backup (test_backup.TestBackup.test_server_profile_backup) ... ok
+test_two_backups_in_same_second_get_distinct_names (test_backup.TestBackup.test_two_backups_in_same_second_get_distinct_names) ... ok
+test_build_index_metadata (test_mrpack.TestFileEntryRules.test_build_index_metadata) ... ok
+test_cdn_vs_override_and_env_mapping (test_mrpack.TestFileEntryRules.test_cdn_vs_override_and_env_mapping) ... ok
+test_local_hash_mismatch_goes_to_overrides (test_mrpack.TestFileEntryRules.test_local_hash_mismatch_goes_to_overrides) ... ok
+test_missing_local_mod_raises (test_mrpack.TestFileEntryRules.test_missing_local_mod_raises) ... ok
+test_missing_local_non_modrinth_raises (test_mrpack.TestFileEntryRules.test_missing_local_non_modrinth_raises) ... ok
+test_real_mrpack_expect_mods_mismatch_caught (test_mrpack.TestRealDistArtifacts.test_real_mrpack_expect_mods_mismatch_caught) ... ok
+test_real_mrpack_has_all_mods (test_mrpack.TestRealDistArtifacts.test_real_mrpack_has_all_mods) ... ok
+test_real_mrpack_valid (test_mrpack.TestRealDistArtifacts.test_real_mrpack_valid) ... ok
+test_real_server_zip_valid (test_mrpack.TestRealDistArtifacts.test_real_server_zip_valid) ... ok
+test_server_zip_tamper_detection (test_mrpack.TestRealDistArtifacts.test_server_zip_tamper_detection) ... ok
+test_config_include_rules (test_mrpack.TestRuleHelpers.test_config_include_rules) ... ok
+test_is_forbidden_path (test_mrpack.TestRuleHelpers.test_is_forbidden_path) ... ok
+test_is_forbidden_server_path (test_mrpack.TestRuleHelpers.test_is_forbidden_server_path) ... ok
+test_scan_private_markers (test_mrpack.TestRuleHelpers.test_scan_private_markers) ... ok
+test_bad_hashes (test_mrpack.TestSyntheticPack.test_bad_hashes) ... ok
+test_carpet_defaults_required (test_mrpack.TestSyntheticPack.test_carpet_defaults_required) ... ok
+test_corrupted_zip_detected (test_mrpack.TestSyntheticPack.test_corrupted_zip_detected) ... ok
+test_default_shader_required (test_mrpack.TestSyntheticPack.test_default_shader_required) ... ok
+test_downloads_must_be_https (test_mrpack.TestSyntheticPack.test_downloads_must_be_https) ... ok
+test_duplicate_file_path (test_mrpack.TestSyntheticPack.test_duplicate_file_path) ... ok
+test_env_validation (test_mrpack.TestSyntheticPack.test_env_validation) ... ok
+test_expected_mod_count_mismatch (test_mrpack.TestSyntheticPack.test_expected_mod_count_mismatch) ... ok
+test_filesize_must_be_positive (test_mrpack.TestSyntheticPack.test_filesize_must_be_positive) ... ok
+test_forbidden_override_files (test_mrpack.TestSyntheticPack.test_forbidden_override_files) ... ok
+test_format_version_must_be_1 (test_mrpack.TestSyntheticPack.test_format_version_must_be_1) ... ok
+test_game_and_dependencies (test_mrpack.TestSyntheticPack.test_game_and_dependencies) ... ok
+test_missing_required_override (test_mrpack.TestSyntheticPack.test_missing_required_override) ... ok
+test_not_a_zip (test_mrpack.TestSyntheticPack.test_not_a_zip) ... ok
+test_overrides_collision_with_files (test_mrpack.TestSyntheticPack.test_overrides_collision_with_files) ... ok
+test_path_outside_allowed_dirs_rejected (test_mrpack.TestSyntheticPack.test_path_outside_allowed_dirs_rejected) ... ok
+test_private_marker_ignored_for_binary_files (test_mrpack.TestSyntheticPack.test_private_marker_ignored_for_binary_files) ... ok
+test_private_marker_in_text_override_detected (test_mrpack.TestSyntheticPack.test_private_marker_in_text_override_detected) ... ok
+test_replaymod_defaults_required (test_mrpack.TestSyntheticPack.test_replaymod_defaults_required) ... ok
+test_resource_pack_order_in_options_required (test_mrpack.TestSyntheticPack.test_resource_pack_order_in_options_required) ... ok
+test_traversal_path_rejected (test_mrpack.TestSyntheticPack.test_traversal_path_rejected) ... ok
+test_valid_synthetic_pack_passes (test_mrpack.TestSyntheticPack.test_valid_synthetic_pack_passes) ... ok
+test_write_mrpack_is_deterministic (test_mrpack.TestSyntheticPack.test_write_mrpack_is_deterministic) ... ok
+test_build_report_matches_dist (test_pack_integration.TestPackIntegration.test_build_report_matches_dist) ... ok
+test_instance_mods_match_manifest (test_pack_integration.TestPackIntegration.test_instance_mods_match_manifest) ... ok
+test_mrpack_reconstructs_tested_instance (test_pack_integration.TestPackIntegration.test_mrpack_reconstructs_tested_instance)
+模拟启动器安装：overrides 解压 + files 从本地已校验缓存复制，再与实测实例逐项比对。 ... ok
+test_original_1211_dir_untouched (test_pack_integration.TestPackIntegration.test_original_1211_dir_untouched) ... ok
+test_rebuild_is_deterministic (test_pack_integration.TestPackIntegration.test_rebuild_is_deterministic)
+用当前 staging 重新生成到临时目录，应与 dist 产物逐字节一致（构建可复现）。 ... ok
+test_server_and_client_shared_configs_consistent (test_pack_integration.TestPackIntegration.test_server_and_client_shared_configs_consistent) ... ok
+test_server_zip_matches_clean_template_plus_extras (test_pack_integration.TestPackIntegration.test_server_zip_matches_clean_template_plus_extras) ... ok
+test_artifact_info_maven_fallback (test_version_resolver.TestBuildInstanceHelpers.test_artifact_info_maven_fallback) ... ok
+test_artifact_info_separates_natives_classifier (test_version_resolver.TestBuildInstanceHelpers.test_artifact_info_separates_natives_classifier) ... ok
+test_artifact_info_style_b_natives (test_version_resolver.TestBuildInstanceHelpers.test_artifact_info_style_b_natives) ... ok
+test_merge_version_json_keeps_natives_separate_and_fabric_wins (test_version_resolver.TestBuildInstanceHelpers.test_merge_version_json_keeps_natives_separate_and_fabric_wins) ... ok
+test_rule_allows_os_and_arch (test_version_resolver.TestBuildInstanceHelpers.test_rule_allows_os_and_arch) ... ok
+test_enable_cheats_and_creative_patches_values (test_version_resolver.TestCheatsNbt.test_enable_cheats_and_creative_patches_values) ... ok
+test_missing_tag_raises (test_version_resolver.TestCheatsNbt.test_missing_tag_raises) ... ok
+test_pick_jar_file_fallback_first_non_source (test_version_resolver.TestResolveHelpers.test_pick_jar_file_fallback_first_non_source) ... ok
+test_pick_jar_file_none_raises (test_version_resolver.TestResolveHelpers.test_pick_jar_file_none_raises) ... ok
+test_pick_jar_file_prefers_primary (test_version_resolver.TestResolveHelpers.test_pick_jar_file_prefers_primary) ... ok
+test_read_fabric_meta_non_mod_jar (test_version_resolver.TestResolveHelpers.test_read_fabric_meta_non_mod_jar) ... ok
+test_read_fabric_meta_with_nested_jars (test_version_resolver.TestResolveHelpers.test_read_fabric_meta_with_nested_jars) ... ok
+test_and_or_ranges (test_version_resolver.TestVersionParsing.test_and_or_ranges) ... ok
+test_cmp_ver (test_version_resolver.TestVersionParsing.test_cmp_ver) ... ok
+test_comparison_operators (test_version_resolver.TestVersionParsing.test_comparison_operators) ... ok
+test_exact_pin (test_version_resolver.TestVersionParsing.test_exact_pin) ... ok
+test_multi_version_requirement_like_gca (test_version_resolver.TestVersionParsing.test_multi_version_requirement_like_gca) ... ok
+test_norm_ver_basic (test_version_resolver.TestVersionParsing.test_norm_ver_basic) ... ok
+test_tilde_range (test_version_resolver.TestVersionParsing.test_tilde_range) ... ok
+test_wildcards_and_any (test_version_resolver.TestVersionParsing.test_wildcards_and_any) ... ok
+
+----------------------------------------------------------------------
+Ran 73 tests in 29.411s
+
+OK
