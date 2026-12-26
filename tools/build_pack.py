@@ -47,20 +47,11 @@ EXPECTED_RESOURCE_PACKS = [
     "file/§6Dimensionalized 3D Essentials.zip",
     "file/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
     "file/Sodium(钠)模组汉化包8.zip",
-    "file/CozyUI+_v1.11_no-fonts.zip",
-    "file/Better-Leaves-9.6.zip",
-    "file/FreshAnimations_v1.11.3_1.20+.zip",
-    "file/FA+All_Extensions-v1.10.3.zip",
-    "file/Simple Grass Flowers v2.0.0.zip",
-    "file/Fancy Crops v1.3.zip",
-    "file/LowOnFire v26.2§8.zip",
-    "file/Redstone Tweaks 2.5.3.zip",
-    "file/XK redstone display 26.4.zip",
     "file/FA+Player-v1.1.zip",
     "file/§lBetter Beds.zip",
 ]
-# 仅随包附带、默认不启用（完整材质重绘 / 另一套 3D 风格，想换风格时在游戏里启用）
-OPTIONAL_RESOURCE_PACKS = ["file/JICKLUS.zip", "file/3D Remix.zip"]
+# 已取消启用、改名为 Z 前缀并仅留在实例本地的材质包，不再随整合包分发
+OPTIONAL_RESOURCE_PACKS = []
 
 # 不进入客户端的模组：ViaFabricPlus 移至 optional-mods，QuickBackupMulti 已移除
 EXCLUDED_MOD_SLUGS = {"viafabricplus", "quickbackupmulti"}

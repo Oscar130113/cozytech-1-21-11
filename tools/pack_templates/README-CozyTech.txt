@@ -6,12 +6,11 @@ CozyTech 温馨生电 1.21.11  (v1.0.0)
 - 光影：默认 Complementary Reimagined r5.10.1 + Euphoria Patches 1.11.8
   * 首次启动时 EuphoriaPatcher 会自动生成 "ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8" 文件夹，属于正常现象，请勿删除
   * 另附轻量 MakeUp Ultra Fast 9.6b（低配首选），可在「选项 → 视频设置 → 光影包」中切换（O 键可快捷打开）
-- 材质（已按加载顺序启用 15 个 + 2 个可选）：
+- 材质（精简为 6 个启用，聚焦 3D 与丝滑动作）：
   * 3D 底层：3D Default v1.16.1（原版风 3D 方块/物品模型，含 1.21.11 专用 overlay）、§6Dimensionalized 3D Essentials 1.7.1（凸出式 3D 方块，1.21.11 原生）
-  * 功能与美化：Xaero 汉化、Sodium 汉化、Better Leaves 9.6、CozyUI+ v1.11、Fresh Animations v1.11.3、Fresh Animations Extensions 1.10.3、Simple Grass Flowers 2.0.0、Fancy Crops 1.3、Low On Fire 26.4、Redstone Tweaks 2.5.3、XK 红显 v26.4
-  * 人物动作与 3D 床：FA+Player v1.1（Fresh Animations 官方玩家动作扩展，EMF CEM）、§lBetter Beds 3.0（3D 床模型）
-  * 另附 2 个可选、默认不启用：JICKLUS（完整材质重绘，乡村/经典风）、3D Remix v1.6.3（另一套精选 3D 模型合集，与 3D Default 风格互斥，二选一；启用 JICKLUS 时注意把它拖到最下面）
-  * Redstone Tweaks 与 XK 红显在 35 个方块状态文件上重叠（当前 XK 在上优先）；想让 Redstone Tweaks 优先可把它拖到 XK 上方
+  * 必需汉化：Xaero 汉化、Sodium 汉化
+  * 玩家动作与 3D 床：FA+Player v1.1（Fresh Animations 官方玩家动作扩展，EMF CEM）、§lBetter Beds 3.0（3D 床模型）
+  * 其余材质包已取消启用、文件名前加 `Z` 留在本地资源包文件夹，按字母序排在最底部；整合包不再附带，需要时可在「资源包」界面自行启用
 - 魔改铁砧：NoExpensive（MineConf 配置：11 组互斥附魔共存、最大修理等级 39）+ TaxFreeLevels（砂轮不耗原装备、铁砧不涨惩罚）+ Grind Enchantments
 - 连锁挖矿：FTB Ultimine 默认开启（64 格 / 20.0）；搬运：Carry On 默认开启
 - Carpet 默认规则（config/carpet/default_carpet.conf）：语言 zh_cn、fakePlayerResident=true（假人驻留）、openFakePlayerInventory=true
