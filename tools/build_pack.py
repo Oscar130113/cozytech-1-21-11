@@ -49,6 +49,7 @@ EXPECTED_RESOURCE_PACKS = [
     "file/Sodium(钠)模组汉化包8.zip",
     "file/FA+Player-v1.1.zip",
     "file/§lBetter Beds.zip",
+    "file/Emissive Glowing Ores (26.4).zip",
 ]
 # 已取消启用、改名为 Z 前缀并仅留在实例本地的材质包，不再随整合包分发
 OPTIONAL_RESOURCE_PACKS = []

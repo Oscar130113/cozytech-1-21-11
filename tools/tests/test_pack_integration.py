@@ -87,7 +87,7 @@ class TestPackIntegration(unittest.TestCase):
         self.assertEqual(shaders, sorted(["ComplementaryReimagined_r5.10.1.zip", "MakeUp-UltraFast-9.6b.zip",
                                           bp.DEFAULT_SHADER]))
         rps = sorted(n for n in os.listdir(os.path.join(IDIR, "resourcepacks")) if n.endswith(".zip"))
-        self.assertEqual(len(rps), 17)  # 6 启用 + 11 个 Z 前缀取消启用的本地包
+        self.assertEqual(len(rps), 18)  # 7 启用 + 11 个 Z 前缀取消启用的本地包
 
     def test_mrpack_reconstructs_tested_instance(self):
         """模拟启动器安装：overrides 解压 + files 从本地已校验缓存复制，再与实测实例逐项比对。"""

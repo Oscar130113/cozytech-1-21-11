@@ -421,13 +421,13 @@ class TestRealDistArtifacts(unittest.TestCase):
         rep = bp.validate_mrpack(REAL_MRPACK)
         self.assertEqual(rep["errors"], [])
         self.assertEqual(rep["mod_count"], 79)
-        self.assertEqual(rep["file_count"], 83)
+        self.assertEqual(rep["file_count"], 84)
         idx = rep["index"]
         self.assertEqual(idx["dependencies"], {"minecraft": "1.21.11", "fabric-loader": "0.20.1"})
         mods = [f for f in idx["files"] if f["path"].startswith("mods/")]
         res = [f for f in idx["files"] if not f["path"].startswith("mods/")]
         self.assertEqual(len(mods), 77)
-        self.assertEqual(len(res), 6)  # 2 光影 + 4 材质（3D Default / Dimensionalized / FA+Player / Better Beds；另 2 个汉化为 overrides）
+        self.assertEqual(len(res), 7)  # 2 光影 + 5 材质（3D Default / Dimensionalized / FA+Player / Better Beds / Emissive Glowing Ores；另 2 个汉化为 overrides）
         self.assertTrue(all(f["env"] == {"client": "required", "server": "unsupported"} for f in res))
         self.assertTrue(any(f["env"]["server"] == "required" for f in mods))
         self.assertTrue(any(f["env"]["server"] == "unsupported" for f in mods))

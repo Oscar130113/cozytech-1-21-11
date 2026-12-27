@@ -75,6 +75,6 @@ test_tilde_range (test_version_resolver.TestVersionParsing.test_tilde_range) ...
 test_wildcards_and_any (test_version_resolver.TestVersionParsing.test_wildcards_and_any) ... ok
 
 ----------------------------------------------------------------------
-Ran 73 tests in 43.799s
+Ran 73 tests in 24.135s
 
 OK

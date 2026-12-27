@@ -6,8 +6,9 @@ CozyTech 温馨生电 1.21.11  (v1.0.0)
 - 光影：默认 Complementary Reimagined r5.10.1 + Euphoria Patches 1.11.8
   * 首次启动时 EuphoriaPatcher 会自动生成 "ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8" 文件夹，属于正常现象，请勿删除
   * 另附轻量 MakeUp Ultra Fast 9.6b（低配首选），可在「选项 → 视频设置 → 光影包」中切换（O 键可快捷打开）
-- 材质（精简为 6 个启用，聚焦 3D 与丝滑动作）：
+- 材质（精简为 7 个启用，聚焦 3D 与丝滑动作）：
   * 3D 底层：3D Default v1.16.1（原版风 3D 方块/物品模型，含 1.21.11 专用 overlay）、§6Dimensionalized 3D Essentials 1.7.1（凸出式 3D 方块，1.21.11 原生）
+  * 矿物发光：Emissive Glowing Ores 26.4（纯 `_e` 自发光叠加层，让矿石矿点在暗处发亮；由已装的 Continuity 提供 OptiFine 自发光支持，不改基础贴图与模型，与 3D Default 无冲突）
   * 必需汉化：Xaero 汉化、Sodium 汉化
   * 玩家动作与 3D 床：FA+Player v1.1（Fresh Animations 官方玩家动作扩展，EMF CEM）、§lBetter Beds 3.0（3D 床模型）
   * 其余材质包已取消启用、文件名前加 `Z` 留在本地资源包文件夹，按字母序排在最底部；整合包不再附带，需要时可在「资源包」界面自行启用

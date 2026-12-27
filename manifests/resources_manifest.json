@@ -491,5 +491,24 @@
       "size": 114299,
       "file_type": null
     }
+  },
+  "emissive-glowing-ores": {
+    "slug": "emissive-glowing-ores",
+    "folder": "resourcepacks",
+    "version_id": "pDhnndyp",
+    "version_number": "26.4",
+    "project_id": "k79JoCCw",
+    "file": {
+      "id": "WvDFeMfy",
+      "hashes": {
+        "sha1": "cc04a9a17a2ad964d6f54c39221b49163098b83a",
+        "sha512": "aa42b80606f6909964a25df0c2b52550705faba1ea4c200d89ee765a8cfcbbaf46afc95ca6d2255f5551a22def27f7e35f2b0fcc657512e74b12014ee09040da"
+      },
+      "url": "https://cdn.modrinth.com/data/k79JoCCw/versions/pDhnndyp/Emissive%20Glowing%20Ores%20%2826.4%29.zip",
+      "filename": "Emissive Glowing Ores (26.4).zip",
+      "primary": true,
+      "size": 13215,
+      "file_type": null
+    }
   }
 }
