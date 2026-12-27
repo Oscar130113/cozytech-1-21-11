@@ -12,6 +12,7 @@ CozyTech 温馨生电 1.21.11  (v1.0.0)
   * 必需汉化：Xaero 汉化、Sodium 汉化
   * 玩家动作与 3D 床：FA+Player v1.1（Fresh Animations 官方玩家动作扩展，EMF CEM）、§lBetter Beds 3.0（3D 床模型）
   * 其余材质包已取消启用、文件名前加 `Z` 留在本地资源包文件夹，按字母序排在最底部；整合包不再附带，需要时可在「资源包」界面自行启用
+- 调试快捷键（1.21.11 新机制）：先按住「调试修饰键」(F3) 再按对应键 —— F3 切换调试叠加层、F3+B 显示判定箱、F3+G 显示区块边界、F3+H 显示高级提示框、F3+F6 打开调试选项界面、F3+F4 游戏模式切换器、F3+N 循环旁观模式、F3+C 复制位置；macOS 若 F3 被调度中心占用，请在 系统设置 → 键盘 → 键盘快捷键 → 功能键 中开启「将 F1、F2 等键用作标准功能键」
 - 魔改铁砧：NoExpensive（MineConf 配置：11 组互斥附魔共存、最大修理等级 39）+ TaxFreeLevels（砂轮不耗原装备、铁砧不涨惩罚）+ Grind Enchantments
 - 连锁挖矿：FTB Ultimine 默认开启（64 格 / 20.0）；搬运：Carry On 默认开启
 - Carpet 默认规则（config/carpet/default_carpet.conf）：语言 zh_cn、fakePlayerResident=true（假人驻留）、openFakePlayerInventory=true
