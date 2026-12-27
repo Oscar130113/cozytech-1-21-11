@@ -22,7 +22,7 @@ TEMPLATES = os.path.join(TOOLS, "pack_templates")
 DEFAULT_INSTANCE = os.environ.get("COZYTECH_INSTANCE", os.path.join(os.environ.get("MC_DIR", os.path.expanduser("~/.minecraft")), "versions", "1.21.11-Fabric-CozyTech"))
 
 PACK_NAME = "CozyTech 温馨生电 1.21.11"
-PACK_VERSION = "1.0.0"
+PACK_VERSION = "1.0.1"
 MC_VERSION = "1.21.11"
 LOADER_VERSION = "0.20.1"
 PACK_SUMMARY = ("基于原 1.21.1 生电整合包升级到 1.21.11：Carpet / GCA / Litematica 生电套件、"
