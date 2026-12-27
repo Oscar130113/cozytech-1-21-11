@@ -7,7 +7,7 @@
 - **生电核心**：Carpet 1.4.194、GCA 2.12.11、Litematica 0.26.17 / Printer 3.2.1B、MaLiLib、Syncmatica、Tweakeroo、MiniHUD、Item Scroller；假人默认驻留（`fakePlayerResident=true`）
 - **魔改铁砧**：NoExpensive（11 组互斥附魔共存、`max_leve=39`）+ TaxFreeLevels + Grind Enchantments，砂轮不耗原装备、铁砧不涨惩罚
 - **连锁与搬运**：FTB Ultimine 默认开启、Carry On、Inventory Profiles Next、Mouse Tweaks 等
-- **视觉**：Complementary Reimagined r5.10.1 + Euphoria Patches 1.11.8（默认）+ MakeUp Ultra Fast 9.6b（低配）；精简为 7 个启用材质（3D Default / Dimensionalized 3D Essentials / FA+Player / Better Beds / Emissive Glowing Ores / Xaero 汉化 / Sodium 汉化）；ReplayMod 自动录像
+- **视觉**：Complementary Reimagined r5.10.1 + Euphoria Patches 1.11.8（默认）+ MakeUp Ultra Fast 9.6b（低配）；精简为 8 个启用材质（3D Default / Dimensionalized 3D Essentials / FA+Player / Better Beds / Emissive Glowing Ores / Seamless Glass / Xaero 汉化 / Sodium 汉化）；ReplayMod 自动录像
 - **丝滑动作**：SmoothPlayerAnimations 2.1.0 + FA+Player + Not Enough Animations + Wavey Capes + 3D Skin Layers + Fancy World Animations
 - **小地图**：Xaero's Minimap / World Map + 汉化 + XaeroPlus + playerposition，默认配置随包分发
 - **性能优化**：Sodium / Iris / Lithium / FerriteCore / C2ME / EntityCulling / More Culling / BadOptimizations / Clumps / ThreadTweak
@@ -19,7 +19,7 @@
 |---|---|
 | 客户端模组 | 79（全部实测加载） |
 | 服务端模组 | 28 |
-| 启用材质包 | 7（聚焦 3D 与丝滑动作，含矿物发光） |
+| 启用材质包 | 8（聚焦 3D 与丝滑动作，含矿物发光与无缝玻璃覆盖包） |
 | 光影 | 2 套 |
 | 自动化测试 | 73 项全部通过 |
 

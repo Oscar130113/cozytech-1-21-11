@@ -7,6 +7,7 @@
 """
 import argparse
 import hashlib
+import io
 import json
 import os
 import shutil
@@ -22,7 +23,7 @@ TEMPLATES = os.path.join(TOOLS, "pack_templates")
 DEFAULT_INSTANCE = os.environ.get("COZYTECH_INSTANCE", os.path.join(os.environ.get("MC_DIR", os.path.expanduser("~/.minecraft")), "versions", "1.21.11-Fabric-CozyTech"))
 
 PACK_NAME = "CozyTech 温馨生电 1.21.11"
-PACK_VERSION = "1.0.1"
+PACK_VERSION = "1.0.2"
 MC_VERSION = "1.21.11"
 LOADER_VERSION = "0.20.1"
 PACK_SUMMARY = ("基于原 1.21.1 生电整合包升级到 1.21.11：Carpet / GCA / Litematica 生电套件、"
@@ -44,6 +45,7 @@ DEFAULT_IRIS_PROPS = (
 )
 EXPECTED_RESOURCE_PACKS = [
     "file/3D Default 1.21.2+ v1.16.1.zip",
+    "file/Seamless Glass.zip",  # 覆盖 3D Default 的 3D 玻璃模型，恢复原版模型以启用 Continuity 无缝玻璃
     "file/§6Dimensionalized 3D Essentials.zip",
     "file/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
     "file/Sodium(钠)模组汉化包8.zip",
@@ -601,6 +603,28 @@ def validate_mrpack(path, expect_mods=79, expect_files=None):
         for rp in EXPECTED_RESOURCE_PACKS:
             if rp not in opts:
                 err("options.txt 未启用材质: " + rp)
+        # 无缝玻璃覆盖包：必须在 3D Default 之上，且还原的是原版 cube_all 玻璃模型
+        sg_rel = "resourcepacks/Seamless Glass.zip"
+        if sg_rel not in ov_rels:
+            err("缺少 overrides/" + sg_rel)
+        else:
+            try:
+                with zipfile.ZipFile(io.BytesIO(zf.read(ov_rels[sg_rel]))) as sgz:
+                    gj = json.loads(sgz.read("assets/minecraft/models/block/glass.json"))
+                    if gj.get("parent") != "minecraft:block/cube_all":
+                        err("Seamless Glass 的 glass.json 应为原版 cube_all（否则无法配合 Continuity 连通纹理）")
+                    if "assets/minecraft/models/block/template_glass_pane_side.json" not in sgz.namelist():
+                        err("Seamless Glass 缺少原版玻璃板模板")
+            except (zipfile.BadZipFile, KeyError, ValueError) as e:
+                err("Seamless Glass 覆盖包解析失败: %s" % e)
+        rp_line = next((l for l in opts.splitlines() if l.startswith("resourcePacks:")), "")
+        try:
+            rp_arr = json.loads(rp_line.split(":", 1)[1])
+            if "file/Seamless Glass.zip" in rp_arr and "file/3D Default 1.21.2+ v1.16.1.zip" in rp_arr:
+                if rp_arr.index("file/Seamless Glass.zip") < rp_arr.index("file/3D Default 1.21.2+ v1.16.1.zip"):
+                    err("Seamless Glass 必须排在 3D Default 之上")
+        except (ValueError, IndexError):
+            err("options.txt resourcePacks 解析失败")
         if "lang:zh_cn" not in opts:
             err("options.txt 语言应为 zh_cn")
         if "config/ftbultimine-server.json5" not in ov_rels:

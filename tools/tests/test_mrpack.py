@@ -68,6 +68,14 @@ def make_overrides(root):
     write(os.path.join(root, "optional-mods", "README.txt"), "optional\n")
     write(os.path.join(root, "backup.py"), "# backup\n")
     write(os.path.join(root, "README-CozyTech.txt"), "readme\n")
+    # 无缝玻璃覆盖包：原版 cube_all 玻璃模型 + 玻璃板模板
+    sg = os.path.join(root, "resourcepacks", "Seamless Glass.zip")
+    os.makedirs(os.path.dirname(sg), exist_ok=True)
+    with zipfile.ZipFile(sg, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("pack.mcmeta", '{"pack":{"pack_format":75}}')
+        zf.writestr("assets/minecraft/models/block/glass.json",
+                    '{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/glass"}}')
+        zf.writestr("assets/minecraft/models/block/template_glass_pane_side.json", "{}")
 
 
 def make_index():
@@ -438,6 +446,7 @@ class TestRealDistArtifacts(unittest.TestCase):
             self.assertIn("overrides/mods/ftb-ultimine-fabric-2111.1.1.jar", names)
             self.assertIn("overrides/resourcepacks/Sodium(钠)模组汉化包8.zip", names)
             self.assertIn("overrides/resourcepacks/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip", names)
+            self.assertIn("overrides/resourcepacks/Seamless Glass.zip", names)
             import io
             with zipfile.ZipFile(REAL_MRPACK) as z2:
                 _zh_zip = zipfile.ZipFile(io.BytesIO(z2.read("overrides/resourcepacks/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip")))
@@ -445,6 +454,11 @@ class TestRealDistArtifacts(unittest.TestCase):
             self.assertIn("/", _zh["gui.xaero_disable_enable"],
                           "Xaero 汉化按钮键必须保留 / 分隔符，否则 GuiWaypoints.updateButtons 崩溃")
             self.assertIn("overrides/optional-mods/ViaFabricPlus-4.4.15.jar", names)
+            _opts = z.read("overrides/options.txt").decode("utf-8", "replace")
+            _rp = json.loads(next(l for l in _opts.splitlines() if l.startswith("resourcePacks:")).split(":", 1)[1])
+            self.assertIn("file/Seamless Glass.zip", _rp)
+            self.assertGreater(_rp.index("file/Seamless Glass.zip"), _rp.index("file/3D Default 1.21.2+ v1.16.1.zip"),
+                               "Seamless Glass 必须在 3D Default 之上才能覆盖其 3D 玻璃模型")
             self.assertIn("overrides/config/xaero/minimap/profiles/default.cfg", names)
             self.assertFalse(any("waypoints" in n.lower() for n in names))
             self.assertFalse(any("rethinking" in n for n in names))

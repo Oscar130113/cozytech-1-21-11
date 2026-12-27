@@ -1,4 +1,4 @@
-CozyTech 1.21.11 服务端说明 (v1.0.1)
+CozyTech 1.21.11 服务端说明 (v1.0.2)
 =====================================
 环境要求：Java 21（与客户端一致）。Linux / macOS 直接运行 start-server.sh；Windows 请使用 WSL，或参照 start-server.sh 里的启动参数自行编写脚本。
 

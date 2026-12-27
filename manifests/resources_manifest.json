@@ -510,5 +510,11 @@
       "size": 13215,
       "file_type": null
     }
+  },
+  "seamless-glass": {
+    "slug": "seamless-glass",
+    "folder": "resourcepacks",
+    "path": "resourcepacks/Seamless Glass.zip",
+    "note": "本地生成（tools/make_seamless_glass_pack.py）：恢复原版玻璃方块与玻璃板模型，让 Continuity 内置 default 包的连通纹理（无缝玻璃）重新生效；体积约 7 KB，随 overrides 分发"
   }
 }

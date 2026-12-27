@@ -2,35 +2,35 @@
   "builtAt": "deterministic",
   "pack": {
     "name": "CozyTech 温馨生电 1.21.11",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "minecraft": "1.21.11",
     "fabricLoader": "0.20.1"
   },
   "mrpack": {
-    "file": "CozyTech-1.21.11-1.0.1.mrpack",
-    "bytes": 32862489,
-    "sha256": "675f5625ce60d645128236b154c22d3c8b61c97b08e5c02479196e1278a894bd",
+    "file": "CozyTech-1.21.11-1.0.2.mrpack",
+    "bytes": 32865962,
+    "sha256": "bb3abcf7e0d90033d1747b6ded3f3425234906360bf047a7c76217f7364a05d7",
     "files_cdn": 84,
     "mods_total": 79,
-    "overrides_entries": 444,
+    "overrides_entries": 445,
     "stats": {
       "mods_cdn": 77,
       "mods_override": 2,
       "mods_skipped": 2,
       "res_cdn": 7,
-      "res_override": 2,
+      "res_override": 3,
       "res_skipped": 2
     },
     "overrides": {
       "config": 94,
       "schematics": 340,
-      "overrides_res": 4
+      "overrides_res": 5
     }
   },
   "server_zip": {
-    "file": "CozyTech-1.21.11-1.0.1-server.zip",
+    "file": "CozyTech-1.21.11-1.0.2-server.zip",
     "bytes": 102746631,
-    "sha256": "7a39a2536280a1809f7b13480da42e3b38271a5f5f339de40dd659c6db1353de",
+    "sha256": "fcecf6b7a603513bcfda8a4ea3596488b19b83040eeec6895c5f863ce5bee708",
     "mods": 28
   },
   "override_resources": [
@@ -53,6 +53,11 @@
       "folder": "resourcepacks",
       "filename": "Sodium(钠)模组汉化包8.zip",
       "reason": "local-hash-mismatch"
+    },
+    {
+      "folder": "resourcepacks",
+      "filename": "Seamless Glass.zip",
+      "reason": "non-modrinth"
     }
   ]
 }
