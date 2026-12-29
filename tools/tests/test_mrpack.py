@@ -428,13 +428,13 @@ class TestRealDistArtifacts(unittest.TestCase):
     def test_real_mrpack_valid(self):
         rep = bp.validate_mrpack(REAL_MRPACK)
         self.assertEqual(rep["errors"], [])
-        self.assertEqual(rep["mod_count"], 79)
-        self.assertEqual(rep["file_count"], 84)
+        self.assertEqual(rep["mod_count"], 80)
+        self.assertEqual(rep["file_count"], 85)
         idx = rep["index"]
         self.assertEqual(idx["dependencies"], {"minecraft": "1.21.11", "fabric-loader": "0.20.1"})
         mods = [f for f in idx["files"] if f["path"].startswith("mods/")]
         res = [f for f in idx["files"] if not f["path"].startswith("mods/")]
-        self.assertEqual(len(mods), 77)
+        self.assertEqual(len(mods), 78)
         self.assertEqual(len(res), 7)  # 2 光影 + 5 材质（3D Default / Dimensionalized / FA+Player / Better Beds / Emissive Glowing Ores；另 2 个汉化为 overrides）
         self.assertTrue(all(f["env"] == {"client": "required", "server": "unsupported"} for f in res))
         self.assertTrue(any(f["env"]["server"] == "required" for f in mods))
@@ -476,9 +476,9 @@ class TestRealDistArtifacts(unittest.TestCase):
             idx = json.loads(z.read("modrinth.index.json"))
             cdn_mods = {f["path"].split("/", 1)[1] for f in idx["files"] if f["path"].startswith("mods/")}
             ov_mods = {n.split("/", 2)[2] for n in z.namelist() if n.startswith("overrides/mods/") and n.endswith(".jar")}
-        self.assertEqual(len(cdn_mods), 77)
+        self.assertEqual(len(cdn_mods), 78)
         self.assertEqual(ov_mods, {"ftb-library-fabric-2111.1.1.jar", "ftb-ultimine-fabric-2111.1.1.jar"})
-        self.assertEqual(len(cdn_mods | ov_mods), 79)
+        self.assertEqual(len(cdn_mods | ov_mods), 80)
 
     def test_real_mrpack_expect_mods_mismatch_caught(self):
         rep = bp.validate_mrpack(REAL_MRPACK, expect_mods=62)

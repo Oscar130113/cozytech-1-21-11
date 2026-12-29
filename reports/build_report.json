@@ -2,19 +2,19 @@
   "builtAt": "deterministic",
   "pack": {
     "name": "CozyTech 温馨生电 1.21.11",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "minecraft": "1.21.11",
     "fabricLoader": "0.20.1"
   },
   "mrpack": {
-    "file": "CozyTech-1.21.11-1.0.2.mrpack",
-    "bytes": 32865962,
-    "sha256": "bb3abcf7e0d90033d1747b6ded3f3425234906360bf047a7c76217f7364a05d7",
-    "files_cdn": 84,
-    "mods_total": 79,
+    "file": "CozyTech-1.21.11-1.0.3.mrpack",
+    "bytes": 32866173,
+    "sha256": "32f432444ac952b7a70d1ad6f71cf0731689ca69e9b349efe36fb99c5b5684ec",
+    "files_cdn": 85,
+    "mods_total": 80,
     "overrides_entries": 445,
     "stats": {
-      "mods_cdn": 77,
+      "mods_cdn": 78,
       "mods_override": 2,
       "mods_skipped": 2,
       "res_cdn": 7,
@@ -28,9 +28,9 @@
     }
   },
   "server_zip": {
-    "file": "CozyTech-1.21.11-1.0.2-server.zip",
-    "bytes": 102746631,
-    "sha256": "fcecf6b7a603513bcfda8a4ea3596488b19b83040eeec6895c5f863ce5bee708",
+    "file": "CozyTech-1.21.11-1.0.3-server.zip",
+    "bytes": 102746630,
+    "sha256": "9e96ef1c16cdb7eaf1393e50ffeb8aaf0837d439ebe6849227c02cf276977cb7",
     "mods": 28
   },
   "override_resources": [

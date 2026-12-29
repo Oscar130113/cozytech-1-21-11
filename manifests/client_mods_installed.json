@@ -1344,30 +1344,6 @@
     "version_number": "0.2.10"
   },
   {
-    "slug": "immediatelyfast",
-    "filename": "ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
-    "path": "<实例目录>/mods/ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
-    "fm_id": "immediatelyfast",
-    "fm_version": "1.14.4+1.21.11",
-    "env": "client",
-    "from_modrinth": true,
-    "file_meta": {
-      "id": "n3yQh4tz",
-      "hashes": {
-        "sha1": "f8b73455a14b575fb6627076a4a422140844895e",
-        "sha512": "d8e22ec825a94e10aed6d2b3da258eed2517b86f67c8ef1f5a8cb014ca96227c6d52223c33e39dafefc0ecd3223d87fd13348a9ea8286c1271d3de952586cf27"
-      },
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/H6kGSQ5g/ImmediatelyFast-Fabric-1.14.4%2B1.21.11.jar",
-      "filename": "ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
-      "primary": true,
-      "size": 310833,
-      "file_type": null
-    },
-    "version_id": "H6kGSQ5g",
-    "project_id": "5ZwdcRci",
-    "version_number": "1.14.4+1.21.11-fabric"
-  },
-  {
     "slug": "dynamic-fps",
     "filename": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
     "path": "<实例目录>/mods/dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
@@ -1908,5 +1884,53 @@
     "version_id": "bdL5AYPT",
     "project_id": "ZdlGpqTS",
     "version_number": "2.1.0+1.21.11"
+  },
+  {
+    "slug": "immediatelyfast",
+    "filename": "ImmediatelyFast-Fabric-1.14.5+1.21.11.jar",
+    "path": "<实例目录>/mods/ImmediatelyFast-Fabric-1.14.5+1.21.11.jar",
+    "fm_id": "immediatelyfast",
+    "fm_version": "1.14.5+1.21.11",
+    "env": "client",
+    "from_modrinth": true,
+    "file_meta": {
+      "id": "mQKIrd94",
+      "hashes": {
+        "sha512": "7fb7c978fc8323c85c65478ff97fc08bbe0b9e5db7333297dbbfd3d9a2347aca76ac575728ab1f6876964f1a7d08ac7de0d2309fab0127849c2a5e236e46c02c",
+        "sha1": "1c5127e6096abc35e7b0aaac2204735e9d2368f1"
+      },
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/cXgZrUSN/ImmediatelyFast-Fabric-1.14.5%2B1.21.11.jar",
+      "filename": "ImmediatelyFast-Fabric-1.14.5+1.21.11.jar",
+      "primary": true,
+      "size": 310965,
+      "file_type": null
+    },
+    "version_id": "cXgZrUSN",
+    "project_id": "5ZwdcRci",
+    "version_number": "1.14.5+1.21.11-fabric"
+  },
+  {
+    "slug": "gnetum",
+    "filename": "Gnetum-4.8.0+1.21.11-fabric.jar",
+    "path": "<实例目录>/mods/Gnetum-4.8.0+1.21.11-fabric.jar",
+    "fm_id": "gnetum",
+    "fm_version": "4.8.0+1.21.11-fabric",
+    "env": "client",
+    "from_modrinth": true,
+    "file_meta": {
+      "id": "9857Grvt",
+      "hashes": {
+        "sha1": "c9c50f6d034fcd6a08ab08ee8d38725d6103ff5d",
+        "sha512": "a810c2e8cebdea669fdf6b814b61b85b7c35ea9ffb45f826a14faeeef0c1be8012fe2d440348637a3354309de22d7038968bce0bd5362526a0332c5911f4ecb1"
+      },
+      "url": "https://cdn.modrinth.com/data/7MoE34WK/versions/2J1IJN5o/Gnetum-4.8.0%2B1.21.11-fabric.jar",
+      "filename": "Gnetum-4.8.0+1.21.11-fabric.jar",
+      "primary": true,
+      "size": 119649,
+      "file_type": null
+    },
+    "version_id": "2J1IJN5o",
+    "project_id": "7MoE34WK",
+    "version_number": "4.8.0+1.21.11-fabric"
   }
 ]

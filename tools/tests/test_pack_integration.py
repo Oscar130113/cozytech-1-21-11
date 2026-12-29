@@ -79,7 +79,7 @@ class TestPackIntegration(unittest.TestCase):
             mods = json.load(f)
         expected = sorted(m["filename"] for m in mods if m["slug"] not in bp.EXCLUDED_MOD_SLUGS)
         actual = sorted(n for n in os.listdir(os.path.join(IDIR, "mods")) if n.endswith(".jar"))
-        self.assertEqual(len(actual), 79)
+        self.assertEqual(len(actual), 80)
         self.assertEqual(actual, expected)
         self.assertEqual(os.listdir(os.path.join(IDIR, "optional-mods")), ["ViaFabricPlus-4.4.15.jar"])
         self.assertFalse(os.path.exists(os.path.join(IDIR, "mods", "QuickBakcupMulti-Reforged-mc1.21.11-fabric-3.3.3.jar")))
@@ -125,7 +125,7 @@ class TestPackIntegration(unittest.TestCase):
             # 1) 模组集合与实测实例完全一致
             inst_mods = sorted(n for n in os.listdir(os.path.join(inst, "mods")) if n.endswith(".jar"))
             idir_mods = sorted(n for n in os.listdir(os.path.join(IDIR, "mods")) if n.endswith(".jar"))
-            self.assertEqual(len(inst_mods), 79)
+            self.assertEqual(len(inst_mods), 80)
             self.assertEqual(inst_mods, idir_mods)
             # 2) config：除 iris.properties 外与打包时的 overrides 快照逐字节一致（实例是活动目录，玩家游玩会改动其中配置）
             inst_cfg = os.path.join(inst, "config")
@@ -174,7 +174,7 @@ class TestPackIntegration(unittest.TestCase):
         for key, fn in (("mrpack", REAL_MRPACK), ("server_zip", REAL_SERVER_ZIP)):
             self.assertEqual(rep[key]["bytes"], os.path.getsize(fn))
             self.assertEqual(rep[key]["sha256"], file_hash(fn, "sha256"))
-        self.assertEqual(rep["mrpack"]["mods_total"], 79)
+        self.assertEqual(rep["mrpack"]["mods_total"], 80)
         self.assertEqual(rep["server_zip"]["mods"], 28)
 
     def test_rebuild_is_deterministic(self):

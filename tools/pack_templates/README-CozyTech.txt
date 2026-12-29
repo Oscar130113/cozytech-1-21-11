@@ -1,4 +1,4 @@
-CozyTech 温馨生电 1.21.11  (v1.0.2)
+CozyTech 温馨生电 1.21.11  (v1.0.3)
 =====================================
 基于原「1.21.1-Fabric 0.16.14」生电整合包升级重制：Minecraft 1.21.11 + Fabric Loader 0.20.1（需要 Java 21）
 
@@ -19,7 +19,7 @@ CozyTech 温馨生电 1.21.11  (v1.0.2)
 - Carpet 默认规则（config/carpet/default_carpet.conf）：语言 zh_cn、fakePlayerResident=true（假人驻留）、openFakePlayerInventory=true
 - ReplayMod：单人自动录像（recordServer=false，进服不自动录）
 - MASA 系配置沿用原包：Tweakeroo 精准放置、Litematica easyPlaceHold 等
-- 性能优化：Sodium 0.8.15 + Iris 1.10.8 + Sodium Extra（含 macOS 降低分辨率）+ Lithium + FerriteCore + Krypton + ImmediatelyFast + Dynamic FPS + EMF/ETF
+- 性能优化：Sodium 0.8.15 + Iris 1.10.8 + Sodium Extra（含 macOS 降低分辨率）+ Lithium + FerriteCore + Krypton + ImmediatelyFast 1.14.5 + Gnetum 4.8.0（HUD 分帧缓存，与 ImmediatelyFast 官方声明完全兼容）+ Dynamic FPS + EMF/ETF
   * 追加：C2ME 0.3.6（区块生成/加载并发）、EntityCulling 1.12.3（遮挡剔除）、More Culling 1.6.2（树叶/方块面剔除）、BadOptimizations 3.0.1、Clumps（经验球合并）、ThreadTweak（线程优先级）
   * 低配建议：视频设置里渲染距离 10~12、模拟距离 8、实体阴影关、粒子「减少」，光影用 MakeUp Ultra Fast
 - 动作优化（均为客户端视觉向，不改玩法）：
@@ -37,7 +37,7 @@ CozyTech 温馨生电 1.21.11  (v1.0.2)
 - 原包里的「Shooting Star Demo」未移植
 
 三、联机 / 自建服务器
-- 服务端为独立压缩包 CozyTech-1.21.11-1.0.2-server.zip（服务端模组 + 启动脚本 + authlib-injector）
+- 服务端为独立压缩包 CozyTech-1.21.11-1.0.3-server.zip（服务端模组 + 启动脚本 + authlib-injector）
 - 服务器 online-mode=true，并通过 authlib-injector 指向 LittleSkin 外置验证：玩家在启动器用 LittleSkin 账号登录即可进服
 - 默认端口 25599（可在 server.properties 修改）；首次启动前需把 eula.txt 改为 eula=true
 - 客户端与服务端模组版本需一致（FTB Library / Ultimine 2111.1.1、Carpet 1.4.194、GCA 2.12.11 等）
