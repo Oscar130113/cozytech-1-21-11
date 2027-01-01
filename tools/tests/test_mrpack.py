@@ -72,7 +72,7 @@ def make_overrides(root):
     sg = os.path.join(root, "resourcepacks", "Seamless Glass.zip")
     os.makedirs(os.path.dirname(sg), exist_ok=True)
     with zipfile.ZipFile(sg, "w", zipfile.ZIP_DEFLATED) as zf:
-        zf.writestr("pack.mcmeta", '{"pack":{"pack_format":75}}')
+        zf.writestr("pack.mcmeta", '{"pack":{"pack_format":75,"min_format":[69,0],"max_format":[104,114514]}}')
         zf.writestr("assets/minecraft/models/block/glass.json",
                     '{"parent":"minecraft:block/cube_all","textures":{"all":"minecraft:block/glass"}}')
         zf.writestr("assets/minecraft/models/block/template_glass_pane_side.json", "{}")
@@ -429,13 +429,13 @@ class TestRealDistArtifacts(unittest.TestCase):
         rep = bp.validate_mrpack(REAL_MRPACK)
         self.assertEqual(rep["errors"], [])
         self.assertEqual(rep["mod_count"], 80)
-        self.assertEqual(rep["file_count"], 85)
+        self.assertEqual(rep["file_count"], 84)
         idx = rep["index"]
         self.assertEqual(idx["dependencies"], {"minecraft": "1.21.11", "fabric-loader": "0.20.1"})
         mods = [f for f in idx["files"] if f["path"].startswith("mods/")]
         res = [f for f in idx["files"] if not f["path"].startswith("mods/")]
         self.assertEqual(len(mods), 78)
-        self.assertEqual(len(res), 7)  # 2 光影 + 5 材质（3D Default / Dimensionalized / FA+Player / Better Beds / Emissive Glowing Ores；另 2 个汉化为 overrides）
+        self.assertEqual(len(res), 6)  # 2 光影 + 4 材质（3D Default / Dimensionalized / FA+Player / Emissive Glowing Ores；Better Beds 与 2 个汉化因本地修正走 overrides）
         self.assertTrue(all(f["env"] == {"client": "required", "server": "unsupported"} for f in res))
         self.assertTrue(any(f["env"]["server"] == "required" for f in mods))
         self.assertTrue(any(f["env"]["server"] == "unsupported" for f in mods))
@@ -447,6 +447,7 @@ class TestRealDistArtifacts(unittest.TestCase):
             self.assertIn("overrides/resourcepacks/Sodium(钠)模组汉化包8.zip", names)
             self.assertIn("overrides/resourcepacks/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip", names)
             self.assertIn("overrides/resourcepacks/Seamless Glass.zip", names)
+            self.assertIn("overrides/resourcepacks/§lBetter Beds.zip", names)
             import io
             with zipfile.ZipFile(REAL_MRPACK) as z2:
                 _zh_zip = zipfile.ZipFile(io.BytesIO(z2.read("overrides/resourcepacks/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip")))

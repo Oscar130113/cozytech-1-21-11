@@ -1,4 +1,4 @@
-CozyTech 温馨生电 1.21.11  (v1.0.3)
+CozyTech 温馨生电 1.21.11  (v1.0.4)
 =====================================
 基于原「1.21.1-Fabric 0.16.14」生电整合包升级重制：Minecraft 1.21.11 + Fabric Loader 0.20.1（需要 Java 21）
 
@@ -37,7 +37,7 @@ CozyTech 温馨生电 1.21.11  (v1.0.3)
 - 原包里的「Shooting Star Demo」未移植
 
 三、联机 / 自建服务器
-- 服务端为独立压缩包 CozyTech-1.21.11-1.0.3-server.zip（服务端模组 + 启动脚本 + authlib-injector）
+- 服务端为独立压缩包 CozyTech-1.21.11-1.0.4-server.zip（服务端模组 + 启动脚本 + authlib-injector）
 - 服务器 online-mode=true，并通过 authlib-injector 指向 LittleSkin 外置验证：玩家在启动器用 LittleSkin 账号登录即可进服
 - 默认端口 25599（可在 server.properties 修改）；首次启动前需把 eula.txt 改为 eula=true
 - 客户端与服务端模组版本需一致（FTB Library / Ultimine 2111.1.1、Carpet 1.4.194、GCA 2.12.11 等）

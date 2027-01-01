@@ -2,35 +2,35 @@
   "builtAt": "deterministic",
   "pack": {
     "name": "CozyTech 温馨生电 1.21.11",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "minecraft": "1.21.11",
     "fabricLoader": "0.20.1"
   },
   "mrpack": {
-    "file": "CozyTech-1.21.11-1.0.3.mrpack",
-    "bytes": 32866173,
-    "sha256": "32f432444ac952b7a70d1ad6f71cf0731689ca69e9b349efe36fb99c5b5684ec",
-    "files_cdn": 85,
+    "file": "CozyTech-1.21.11-1.0.4.mrpack",
+    "bytes": 32974472,
+    "sha256": "ef7be3b97fbe634eaeeecc49e557c039814beeb853d73076fcdcb5cf2f8fd180",
+    "files_cdn": 84,
     "mods_total": 80,
-    "overrides_entries": 445,
+    "overrides_entries": 447,
     "stats": {
       "mods_cdn": 78,
       "mods_override": 2,
       "mods_skipped": 2,
-      "res_cdn": 7,
-      "res_override": 3,
+      "res_cdn": 6,
+      "res_override": 4,
       "res_skipped": 2
     },
     "overrides": {
-      "config": 94,
+      "config": 95,
       "schematics": 340,
-      "overrides_res": 5
+      "overrides_res": 6
     }
   },
   "server_zip": {
-    "file": "CozyTech-1.21.11-1.0.3-server.zip",
-    "bytes": 102746630,
-    "sha256": "9e96ef1c16cdb7eaf1393e50ffeb8aaf0837d439ebe6849227c02cf276977cb7",
+    "file": "CozyTech-1.21.11-1.0.4-server.zip",
+    "bytes": 102746631,
+    "sha256": "899c410dd57164307c100a57228c10ad07d18ccaf5779136ee9b771ae9d1dd22",
     "mods": 28
   },
   "override_resources": [
@@ -52,6 +52,11 @@
     {
       "folder": "resourcepacks",
       "filename": "Sodium(钠)模组汉化包8.zip",
+      "reason": "local-hash-mismatch"
+    },
+    {
+      "folder": "resourcepacks",
+      "filename": "§lBetter Beds.zip",
       "reason": "local-hash-mismatch"
     },
     {

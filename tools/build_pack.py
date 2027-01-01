@@ -23,7 +23,7 @@ TEMPLATES = os.path.join(TOOLS, "pack_templates")
 DEFAULT_INSTANCE = os.environ.get("COZYTECH_INSTANCE", os.path.join(os.environ.get("MC_DIR", os.path.expanduser("~/.minecraft")), "versions", "1.21.11-Fabric-CozyTech"))
 
 PACK_NAME = "CozyTech 温馨生电 1.21.11"
-PACK_VERSION = "1.0.3"
+PACK_VERSION = "1.0.4"
 MC_VERSION = "1.21.11"
 LOADER_VERSION = "0.20.1"
 PACK_SUMMARY = ("基于原 1.21.1 生电整合包升级到 1.21.11：Carpet / GCA / Litematica 生电套件、"
@@ -208,9 +208,40 @@ def load_manifests(work=WORK):
     return mods, resources
 
 
+
 def server_mod_filenames(work=WORK):
     d = os.path.join(work, "staging", "server_pkg_clean", "mods")
     return set(n for n in os.listdir(d) if n.endswith(".jar"))
+
+
+def check_resource_pack_mcmeta(instance_dir, resources):
+    """1.21.11 对 pack.mcmeta 的新规则：pack_format > 64 时禁用 supported_formats（已废弃），
+    且必须提供 min_format/max_format，否则原版会拒绝加载整个材质包。"""
+    problems = []
+    for key, info in resources.items():
+        if key in EXCLUDED_RESOURCE_KEYS:
+            continue
+        if info.get("folder") != "resourcepacks":
+            continue
+        fm = info.get("file")
+        fn = fm["filename"] if fm else os.path.basename(info.get("path", ""))
+        src = os.path.join(instance_dir, "resourcepacks", fn)
+        if not os.path.isfile(src):
+            continue  # 缺文件由 build_file_entries 统一报错
+        try:
+            with zipfile.ZipFile(src) as z:
+                meta = json.loads(z.read("pack.mcmeta").decode("utf-8-sig"))
+            pk = meta.get("pack", {})
+            pf = pk.get("pack_format")
+            if isinstance(pf, int) and pf > 64:
+                if "supported_formats" in pk:
+                    problems.append("%s: pack_format=%d 仍使用已废弃的 supported_formats（1.21.11 拒绝加载）" % (fn, pf))
+                if "min_format" not in pk or "max_format" not in pk:
+                    problems.append("%s: pack_format=%d 缺少 min_format/max_format（1.21.11 拒绝加载）" % (fn, pf))
+        except (zipfile.BadZipFile, KeyError, ValueError) as e:
+            problems.append("%s: pack.mcmeta 解析失败: %s" % (fn, e))
+    if problems:
+        raise PackValidationError("材质包 pack.mcmeta 校验失败:\n  " + "\n  ".join(problems))
 
 
 def build_file_entries(mods, resources, instance_dir, server_mods):
@@ -603,6 +634,21 @@ def validate_mrpack(path, expect_mods=80, expect_files=None):
         for rp in EXPECTED_RESOURCE_PACKS:
             if rp not in opts:
                 err("options.txt 未启用材质: " + rp)
+        # overrides 内材质包的 pack.mcmeta 必须满足 1.21.11 规则（pack_format>64 禁用 supported_formats 且需 min/max_format）
+        for n in names:
+            if n.startswith("overrides/resourcepacks/") and n.endswith(".zip"):
+                try:
+                    with zipfile.ZipFile(io.BytesIO(zf.read(n))) as rz:
+                        meta = json.loads(rz.read("pack.mcmeta").decode("utf-8-sig"))
+                    pk = meta.get("pack", {})
+                    pf = pk.get("pack_format")
+                    if isinstance(pf, int) and pf > 64:
+                        if "supported_formats" in pk:
+                            err("%s: pack_format>64 使用已废弃的 supported_formats" % n)
+                        if "min_format" not in pk or "max_format" not in pk:
+                            err("%s: pack_format>64 缺少 min_format/max_format" % n)
+                except (zipfile.BadZipFile, KeyError, ValueError) as e:
+                    err("%s: pack.mcmeta 解析失败: %s" % (n, e))
         # 无缝玻璃覆盖包：必须在 3D Default 之上，且还原的是原版 cube_all 玻璃模型
         sg_rel = "resourcepacks/Seamless Glass.zip"
         if sg_rel not in ov_rels:
@@ -732,6 +778,7 @@ def build(instance_dir=DEFAULT_INSTANCE, work=WORK, log=print):
     os.makedirs(dist, exist_ok=True)
     mods, resources = load_manifests(work)
     server_mods = server_mod_filenames(work)
+    check_resource_pack_mcmeta(instance_dir, resources)
     files, override_resources, fstats = build_file_entries(mods, resources, instance_dir, server_mods)
     log("files(CDN): %d 条; 需进 overrides 的资源: %s" % (len(files), [(f[0], f[1], f[3]) for f in override_resources]))
 

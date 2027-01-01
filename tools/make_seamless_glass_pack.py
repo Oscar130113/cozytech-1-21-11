@@ -44,7 +44,6 @@ PANE_TEMPLATES = [
 PACK_META = {
     "pack": {
         "pack_format": 75,
-        "supported_formats": [69, 104],
         "min_format": [69, 0],
         "max_format": [104, 114514],
         "description": "CozyTech 无缝玻璃：恢复原版玻璃模型，让 Continuity 连通纹理生效（覆盖 3D Default 的 3D 玻璃）",
